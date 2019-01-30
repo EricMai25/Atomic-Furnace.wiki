@@ -26,16 +26,15 @@
 Incorporate something like this 
 
     <!DOCTYPE html>
-        <html>
-            <head>
-                <title>The Minimal React Webpack Babel Setup</title>
-            </head>
-            <body>
-                <div id="app">Hello World</div>
-                <script src="./public/bundle.js"></script>
-            </body>
-       </html>
-
+    <html>
+      <head>
+        <title>The Minimal React Webpack Babel Setup</title>
+      </head>
+      <body>
+        <div id="app"></div>
+        <script src="./public/bundle.js"></script>
+      </body>
+    </html>
 ***
 **Set up webpackConfig.js**
 >Remember to change the file paths in red
