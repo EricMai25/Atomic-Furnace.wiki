@@ -74,7 +74,7 @@ npm install --save-dev webpack webpack-dev-server webpack-cli
 ***
 
 ### Installing BABEL
-npm install --save-dev @babel/core @babel/preset-env babel-loader 
+npm install --save-dev @babel/core @babel/preset-env babel-loader <br></br>
 npm install --save-dev @babel/preset-react
 
 ***
