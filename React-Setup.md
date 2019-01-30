@@ -43,27 +43,27 @@ Incorporate something like this
 ```diff
     const path = require('path');
     module.exports = {
--      entry: path.resolve(__dirname, 'INSERTFILEPATH'),
-      output: {
-        filename: 'bundle.js',
--        path: path.resolve(__dirname, 'INSERTFOLDERNAME'),
-      },
-      mode: 'development',
-      devtool: 'inline-source-map',
-      module: {
-        rules: [
-          {
-            test: /\.jsx?$/,
-            exclude: /(node_modules|bower_components)/,
-            use: {
-              loader: 'babel-loader',
-              options: {
-                presets: ['@babel/preset-env', '@babel/preset react']
-              }
-            },
+    entry: path.resolve(__dirname, 'INSERTFILEPATH'),
+    output: {
+    filename: 'bundle.js',
+    path: path.resolve(__dirname, 'INSERTFOLDERNAME'),
+    },
+    mode: 'development',
+    devtool: 'inline-source-map',
+    module: {
+    rules: [
+      {
+        test: /\.jsx?$/,
+        exclude: /(node_modules|bower_components)/,
+        use: {
+          loader: 'babel-loader',
+          options: {
+            presets: ['@babel/preset-env', '@babel/preset-react']
           }
-        ],
+        },
       }
+    ],
+    }
     };
 ```
 ***
@@ -75,7 +75,8 @@ npm install --save-dev webpack webpack-dev-server webpack-cli
 ***
 
 ### Installing BABEL
-npm install --save-dev @babel/core @babel/preset-env babel-loader @babel/preset-react
+npm install --save-dev @babel/core @babel/preset-env babel-loader 
+npm install --save-dev @babel/preset-react
 
 ***
 
