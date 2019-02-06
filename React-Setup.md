@@ -1,4 +1,7 @@
 ### Be in the desired project directory <br></br>
+
+Lets start by initiating a clean and organized directory. 
+
 **In terminal** <br></br>
 
     npm init                    //Initializes NPM in that directory
@@ -18,7 +21,7 @@
     cd ..                       //Travel out of src
 
 
-//should end up in Root Directory
+Should end up in Root Directory
 
 ***
 
